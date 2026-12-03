@@ -10,3 +10,4 @@ cd C:\
 cd "C:\Program Files\Oracle\VirtualBox"
 .\VBoxManage.exe modifymedium disk "D:\Path\To\Your\Windows.vdi" --compact
 ```
+jhggg
