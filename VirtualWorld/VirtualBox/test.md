@@ -21,10 +21,19 @@
 
 ### Callout Boxes (Alerts)
 > [!NOTE]
-> Useful information to remember.
+> Blue box — Useful information that users should know, even when skimming.
+
+> [!TIP]
+> Green box — Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Purple box — Key information users need to know to achieve their goal.
 
 > [!WARNING]
-> Important warning before running a command.
+> Yellow/Orange box — Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Red box — Advises about risks or negative outcomes of certain actions.
 
 ---
 
