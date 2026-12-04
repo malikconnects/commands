@@ -4,11 +4,11 @@
 
   <!-- OPEN VIRTUAL WORLD -->
   <details>
-  <summary><strong>Virtual World</strong></summary>
+  <summary><strong>Virtual World</strong></summary><blockquote>
 
     <!-- OPEN VIRTUAL BOX -->
-    <details>
-    <summary>Virtual Box</summary>
+  <details>
+  <summary>Virtual Box</summary>
 
 * [Shrink Space in Vdi](https://github.com/malikconnects/commands/blob/main/VirtualWorld/VirtualBox/Shrink-VirtualBox-Vdi.md)
 
@@ -24,7 +24,7 @@
     </details>
     <!-- CLOSE VM WARE -->
 
-  </details>
+  </blockquote></details>
   <!-- CLOSE VIRTUAL WORLD -->
 
   <!-- OPEN WINDOWS -->
