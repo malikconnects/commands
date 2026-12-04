@@ -25,7 +25,7 @@
 
   </blockquote></details>
   <!--1  H1 CLOSE VIRTUAL WORLD - H1 CLOSE VIRTUAL WORLD - H1 CLOSE VIRTUAL WORLD - H1 CLOSE VIRTUAL WORLD - H1 1-->
----
+ <hr>
   <!--2  H1 OPEN WINDOWS - H1 OPEN WINDOWS - H1 OPEN VWINDOWS - H1 OPEN WINDOWS - H1 OPEN WINDOWS - H1 2-->
   <details>
   <summary><strong>Windows</strong></summary><blockquote>
