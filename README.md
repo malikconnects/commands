@@ -18,8 +18,7 @@
     <!-- OPEN VM WARE -->
     <details>
     <summary>VM Ware</summary>
-
-* Empty
+    * Empty
 
     </details>
     <!-- CLOSE VM WARE -->
@@ -29,7 +28,7 @@
 
   <!-- OPEN WINDOWS -->
   <details>
-  <summary><strong>Windows</strong></summary>
+  <summary><strong>Windows</strong></summary><blockquote>
 
     <!-- OPEN ACTIVATION -->
     <details>
@@ -40,7 +39,7 @@
     </details>
     <!-- CLOSE ACTIVATION -->
 
-  </details>
+  </blockquote></details>
   <!-- CLOSE WINDOWS -->
 
 </details>
