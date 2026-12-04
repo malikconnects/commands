@@ -1,5 +1,5 @@
 <!-- OPEN INDEX -->
-<details open>
+<details open><blockquote>
 <summary><strong>Index</strong></summary>
 
  <!-- OPEN VIRTUAL WORLD -->
@@ -42,5 +42,5 @@
   </blockquote></details>
   <!-- CLOSE WINDOWS -->
 
-</details>
+</blockquote></details>
 <!-- CLOSE INDEX -->
