@@ -10,7 +10,7 @@
   <details>
   <summary>Virtual Box</summary>
 
-* [Shrink Space in Vdi](https://github.com/malikconnects/commands/blob/main/VirtualWorld/VirtualBox/Shrink-VirtualBox-Vdi.md)
+  * [Shrink Space in Vdi](https://github.com/malikconnects/commands/blob/main/VirtualWorld/VirtualBox/Shrink-VirtualBox-Vdi.md)
 
     </details>
     <!-- CLOSE VIRTUAL BOX -->
