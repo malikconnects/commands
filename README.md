@@ -30,7 +30,7 @@
   <details>
   <summary><strong>Windows</strong></summary><blockquote>
 
-    <!-- OPEN ACTIVATION -->
+   <!-- OPEN ACTIVATION -->
    <details>
    <summary>Activation</summary>
     
