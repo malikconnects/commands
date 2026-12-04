@@ -34,7 +34,7 @@
     <details>
     <summary>Activation</summary>
 
-* [irm/ssl/ts2 Error](https://github.com/malikconnects/commands/blob/main/windows/activation/activation%20error.md)
+ * [irm/ssl/ts2 Error](https://github.com/malikconnects/commands/blob/main/windows/activation/activation%20error.md)
 
     </details>
     <!-- CLOSE ACTIVATION -->
