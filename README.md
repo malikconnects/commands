@@ -1,6 +1,6 @@
 <!-- OPEN INDEX -->
-<details open><blockquote>
-<summary><strong>Index</strong></summary>
+<details open>
+<summary><strong>Index</strong></summary><blockquote>
 
  <!-- OPEN VIRTUAL WORLD -->
   <details>
