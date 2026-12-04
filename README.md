@@ -1,35 +1,47 @@
-"OPEN INDEX" <details open>
+<!-- OPEN INDEX -->
+<details open>
 <summary><strong>Index</strong></summary>
 
-  "OPEN VIRTUAL WORLD" <details>
+  <!-- OPEN VIRTUAL WORLD -->
+  <details>
   <summary><strong>Virtual World</strong></summary>
 
-    "OPEN VIRTUAL BOX" <details>
+    <!-- OPEN VIRTUAL BOX -->
+    <details>
     <summary>Virtual Box</summary>
 
 * [Shrink Space in Vdi](https://github.com/malikconnects/commands/blob/main/VirtualWorld/VirtualBox/Shrink-VirtualBox-Vdi.md)
 
-    "CLOSE VIRTUAL BOX" </details>
+    </details>
+    <!-- CLOSE VIRTUAL BOX -->
 
-    "OPEN VM WARE" <details>
+    <!-- OPEN VM WARE -->
+    <details>
     <summary>VM Ware</summary>
 
 * Empty
 
-    "CLOSE VM WARE" </details>
+    </details>
+    <!-- CLOSE VM WARE -->
 
-  "CLOSE VIRTUAL WORLD" </details>
+  </details>
+  <!-- CLOSE VIRTUAL WORLD -->
 
-  "OPEN WINDOWS" <details>
+  <!-- OPEN WINDOWS -->
+  <details>
   <summary><strong>Windows</strong></summary>
 
-    "OPEN ACTIVATION" <details>
+    <!-- OPEN ACTIVATION -->
+    <details>
     <summary>Activation</summary>
 
 * [irm/ssl/ts2 Error](https://github.com/malikconnects/commands/blob/main/windows/activation/activation%20error.md)
 
-    "CLOSE ACTIVATION" </details>
+    </details>
+    <!-- CLOSE ACTIVATION -->
 
-  "CLOSE WINDOWS" </details>
+  </details>
+  <!-- CLOSE WINDOWS -->
 
-"CLOSE INDEX" </details>
+</details>
+<!-- CLOSE INDEX -->
