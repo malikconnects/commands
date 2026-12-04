@@ -2,11 +2,11 @@
 <details open>
 <summary><strong>Index</strong></summary>
 
-<!-- OPEN VIRTUAL WORLD -->
+ <!-- OPEN VIRTUAL WORLD -->
   <details>
   <summary><strong>Virtual World</strong></summary><blockquote>
 
-    <!-- OPEN VIRTUAL BOX -->
+<!-- OPEN VIRTUAL BOX -->
   <details>
   <summary>Virtual Box</summary>
 
