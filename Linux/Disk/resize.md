@@ -10,3 +10,9 @@
 
 ## 3. If storage is increased overall sda and sum of sda1 to sda'n' does not match the sda, partitions remains old sizes, then
 `sudo growpart sda 3` where 3 is the sda3 (current root) for me. 
+
+## 4. Recheck the partitions and storage.
+`
+lsblk
+df -h
+`
