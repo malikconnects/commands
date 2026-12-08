@@ -1,4 +1,4 @@
-#flatpak
+# Flatpak
 
 ## 1.1 Remove the broken user remote:
 `flatpak remote-delete --user flathub`
