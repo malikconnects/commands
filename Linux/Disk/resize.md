@@ -20,7 +20,8 @@ when checked, that storage of partition will be increased to new size. But make 
 immediately `df -h`. 
 
 ----
-
+<hr>
+----
 # 2. If fileSystem and partitions size mismatch. 
 
 ## 2.1 Check the file system format of which you wanted to extend, sda3.
