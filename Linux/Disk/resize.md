@@ -22,6 +22,7 @@ immediately `df -h`.
 ----
 <hr>
 ----
+
 # 2. If fileSystem and partitions size mismatch. 
 
 ## 2.1 Check the file system format of which you wanted to extend, sda3.
